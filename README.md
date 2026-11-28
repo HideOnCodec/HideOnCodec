@@ -1,4 +1,4 @@
-<h4 > ✋안녕하세요! 백엔드 주니어 개발자 엘모입니다. </h4>
+<h4 > ✋안녕하세요! 주니어 개발자 엘모입니다. </h4>
 <h3 > 🌟 Language </h3>
 <div>
   <img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=OpenJDK&logoColor=white">&nbsp
@@ -6,9 +6,7 @@
 </div>
 <h3> 🌟 BackEnd </h3>
 <div>
-  <img src="https://img.shields.io/badge/springboot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">&nbsp 
-  <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=Thymeleaf&logoColor=white">&nbsp 
-  <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=JUnit5&logoColor=white">&nbsp 
+  <img src="https://img.shields.io/badge/springboot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">&nbsp  
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white">&nbsp 
   <img src="https://img.shields.io/badge/Oracle-BE2E22?style=for-the-badge&logo=Oracle&logoColor=red">
   <br/>
